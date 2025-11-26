@@ -59,12 +59,6 @@ A simple Discord bot that sends "ping" messages every 10 seconds.
 
 The bot sends the following scheduled messages:
 
-- **Everyday at 00:00** - "Please organize your internet log."
-- **Friday at 21:00** - "Please report your estimate score of this month."
-- **Everyday at 11:50** - "Let's have lunch."
-- **Everyday at 19:50** - "Let's have dinner."
-- **Saturday at 22:00** - "Please do weeklyreport."
-
 All times are in **Asia/Tokyo** timezone by default. You can change this by setting the `TIMEZONE` environment variable (e.g., `TIMEZONE=America/New_York`).
 
 ## Note
